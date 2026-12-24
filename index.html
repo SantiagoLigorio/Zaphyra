@@ -380,9 +380,6 @@ main, .footer { position: relative; z-index: 1; }
   .interlude__art .spine-line { stroke-dasharray: none; stroke-dashoffset: 0; }
 }
 
-/* Booking stays intentionally inactive until the published application URL is known. */
-.booking-action--pending { cursor: default; opacity: .78; }
-.booking-action--pending:hover { gap: 24px; border-color: var(--white-low); }
 
 </style>
 </head>
@@ -558,7 +555,7 @@ main, .footer { position: relative; z-index: 1; }
         <h2 class="display-title reveal" id="booking-title">Vamos abrir<br><em>espaço para o som.</em></h2>
         <div class="booking-copy reveal">
           <p>Para propostas, curadoria e contratação, acesse o sistema de booking da Zaphyra. Nele, as informações do evento podem ser encaminhadas de forma estruturada para dar início à conversa profissional.</p>
-          <span class="booking-action booking-action--pending" aria-disabled="true"><span>Booking direto em breve</span><span aria-hidden="true">◌</span></span><p class="booking-copy__status"><span class="status-dot" aria-hidden="true"></span> DESTINO DE CONTRATAÇÃO EM DEFINIÇÃO</p>
+          <a class="booking-action" href="/contratar"><span>Enviar proposta</span><span aria-hidden="true">↗</span></a><p class="booking-copy__status"><span class="status-dot" aria-hidden="true"></span> LEVA MENOS DE TRÊS MINUTOS</p>
         </div>
       </div>
       <div class="booking-specs reveal">

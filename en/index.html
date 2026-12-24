@@ -380,9 +380,6 @@ main, .footer { position: relative; z-index: 1; }
   .interlude__art .spine-line { stroke-dasharray: none; stroke-dashoffset: 0; }
 }
 
-/* Booking stays intentionally inactive until the published application URL is known. */
-.booking-action--pending { cursor: default; opacity: .78; }
-.booking-action--pending:hover { gap: 24px; border-color: var(--white-low); }
 
 </style>
 </head>
@@ -529,7 +526,7 @@ main, .footer { position: relative; z-index: 1; }
 
     <section class="section section--booking" id="booking" aria-labelledby="booking-title">
       <div class="section__head reveal"><p class="section__index">04 <span>/</span> BOOKING</p><p class="section__aside">BRAZIL · INTERNATIONAL</p></div>
-      <div class="booking-layout"><h2 class="display-title reveal" id="booking-title">Make room<br><em>for the sound.</em></h2><div class="booking-copy reveal"><p>For proposals, curation and bookings, access Zaphyra’s booking system. It provides a structured starting point for sharing event details and opening a professional conversation.</p><span class="booking-action booking-action--pending" aria-disabled="true"><span>Direct booking coming soon</span><span aria-hidden="true">◌</span></span><p class="booking-copy__status"><span class="status-dot" aria-hidden="true"></span> BOOKING DESTINATION TO BE CONFIRMED</p></div></div>
+      <div class="booking-layout"><h2 class="display-title reveal" id="booking-title">Make room<br><em>for the sound.</em></h2><div class="booking-copy reveal"><p>For proposals, curation and bookings, access Zaphyra’s booking system. It provides a structured starting point for sharing event details and opening a professional conversation.</p><a class="booking-action" href="/contratar"><span>Send a proposal</span><span aria-hidden="true">↗</span></a><p class="booking-copy__status"><span class="status-dot" aria-hidden="true"></span> UNDER THREE MINUTES · FORM IN PORTUGUESE</p></div></div>
       <div class="booking-specs reveal"><div><span class="meta-label">RESEARCH</span><strong>A personal language within electronic music</strong></div><div><span class="meta-label">SET DEVELOPMENT</span><strong>From gradual building to moments of greater intensity</strong></div><div><span class="meta-label">CONTEXT</span><strong>Selection shaped in dialogue with the curation, time slot and energy of each event</strong></div></div>
     </section>
   </main>

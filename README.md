@@ -19,7 +19,7 @@ Static, responsive, bilingual homepage for Zaphyra, designed as an artistic and 
 - No BPM range is displayed as a defining characteristic.
 - Genres are described as open territories, never as an exclusive label or fixed BPM profile.
 - Booking language emphasizes curatorial context and an adaptive set narrative.
-- The booking system remains marked as in preparation until an actual endpoint exists.
+- The booking button opens the live proposal form at `/contratar`.
 - Images are used as monochrome visual identity assets, not as documentation of live performance.
 
 ## Deploy
@@ -41,4 +41,4 @@ The flower-with-eye engraving leads the hero. The roots/eye engraving accompanie
 
 
 ## Booking destination
-- The public site booking CTA points to the booking project repository URL provided by the site owner: https://github.com/SantiagoLigorio/zaphyra-booking. Replace this with the deployed booking application URL once available. The repository URL is not itself a public-facing booking app, but is used here temporarily because no deployed app URL was provided.
+- The booking CTA on both pages links to `/contratar`, on this same domain. Keep the leading slash: a relative link would break under `/en/`.

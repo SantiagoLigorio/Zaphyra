@@ -13,7 +13,7 @@ IMPORTANTE:
 1. Envie os arquivos e a pasta en/ diretamente para a raiz publicada; não envie a pasta extraída como subpasta.
 2. Não é necessário enviar uma pasta assets/: as imagens e o desenho botânico estão embutidos nos HTMLs, para evitar falhas de caminho de imagem.
 3. O CSS e o JavaScript também estão embutidos. As fontes Google são melhoria progressiva; se não carregarem, há fontes alternativas.
-4. O booking está deliberadamente sem link externo até que seja encontrada a URL pública real do sistema.
+4. O botão de booking leva para /contratar, no mesmo domínio. Mantenha a barra inicial ao editar as páginas.
 5. Após publicar, aguarde a ação GitHub Pages terminar e atualize o navegador com Ctrl+F5.
 
 O domínio CNAME está configurado para zaphyra.xyz.
