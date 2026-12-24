@@ -1,6 +1,6 @@
-ZAPHYRA — PACOTE AUTOCONTIDO PARA GITHUB PAGES
+ZAPHYRA — PACOTE AUTOCONTIDO DO SITE
 
-Este pacote deve ser extraído e o CONTEÚDO interno enviado para a raiz da branch/pasta que o GitHub Pages publica.
+O site é publicado pela Cloudflare (Worker "zaphyra-site") a partir da raiz deste repositório. O GitHub Pages fica ligado apenas como reserva.
 
 Conteúdo incluído:
 - index.html: página em português, com CSS, JavaScript e todas as ilustrações embutidos.
@@ -14,6 +14,7 @@ IMPORTANTE:
 2. Não é necessário enviar uma pasta assets/: as imagens e o desenho botânico estão embutidos nos HTMLs, para evitar falhas de caminho de imagem.
 3. O CSS e o JavaScript também estão embutidos. As fontes Google são melhoria progressiva; se não carregarem, há fontes alternativas.
 4. O botão de booking leva para /contratar, no mesmo domínio. Mantenha a barra inicial ao editar as páginas.
-5. Após publicar, aguarde a ação GitHub Pages terminar e atualize o navegador com Ctrl+F5.
+5. A publicação automática depende da conexão deste repositório com o Worker "zaphyra-site" (Settings > Builds). Sem ela: npx wrangler deploy.
+6. .assetsignore lista o que fica no repositório e não vai para o ar. O redirecionamento do www fica em redireciona-www/.
 
 O domínio CNAME está configurado para zaphyra.xyz.

@@ -24,7 +24,7 @@ Static, responsive, bilingual homepage for Zaphyra, designed as an artistic and 
 
 ## Deploy
 
-Static files; no build step or JavaScript framework required. Google Fonts are optional enhancements with local system fallbacks. This package does not include a `CNAME`; the domain should be added once deployment is ready.
+Static files; no build step or JavaScript framework required. Google Fonts are optional enhancements with local system fallbacks. The site is served by the Cloudflare Worker `zaphyra-site` (see `wrangler.jsonc`); `redireciona-www/` sends `www` to the bare domain. GitHub Pages stays on only as a fallback.
 
 
 ## Art direction

@@ -1,0 +1,14 @@
+# O que fica no repositorio mas nao vai para o ar.
+.git
+.github
+.gitignore
+.assetsignore
+.nojekyll
+.wrangler
+node_modules
+wrangler.jsonc
+CNAME
+README*
+redireciona-www
+# As paginas trazem as imagens embutidas, e /assets/ no dominio e do booking.
+assets
